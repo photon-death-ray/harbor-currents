@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+venv/
+.DS_Store
+*.nc
+*.nc4
+*.csv
+.streamlit/secrets.toml
